@@ -1,0 +1,25 @@
+"Lost Knowledge" es un videojuego educativo diseñado para 
+introducir a los estudiantes de primaria a la filosofía de una forma 
+sencilla, interactiva y emocionante.
+
+La historia se desarrolla en la Polis del Pensamiento, un mundo mítico 
+inspirado en la antigua Grecia, donde los grandes filósofos dejaron 
+enigmas y dilemas que deben resolverse para restaurar la armonía.
+
+El protagonista, un joven valiente y reflexivo, elegido para 
+recuperar los fragmentos de la "Antorcha de la Razón". Su característica 
+especial es el "Diálogo Filosófico", con el que puede hacer preguntas, 
+dialogar con personajes históricos y aprender nuevas ideas.
+
+El jugador podrá explorar escenarios, conversar con filósofos como 
+Sócrates, Platón y Aristóteles, y resolver dilemas éticos mediante 
+decisiones. Para avanzar deberá superar minijuegos de lógica, acertijos 
+morales y debates interactivos. 
+
+Cada nivel representa un concepto filosófico básico (por ejemplo: 
+preguntas sobre el bien y el mal, la justicia, la verdad). 
+Los estudiantes recibirán retroalimentación inmediata y podrán comparar 
+sus respuestas con diferentes perspectivas.
+
+El juego se desarrollará en Unity, con soporte para PC y tablets, 
+con gráficos 2D inspirados en la Grecia antigua.
